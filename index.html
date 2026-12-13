@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiebreak</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500..900&family=Karla:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header class="nav">
+  <a class="logo" href="#/"><span class="logo-mark" aria-hidden="true">✓</span>tiebreak</a>
+  <nav aria-label="Main"><a href="#/">My polls</a><a class="btn" href="#/new">+ New poll</a></nav>
+</header>
+<!-- JS bütün səhifələri bu <main> daxilinə çəkir -->
+<main id="app" tabindex="-1"></main>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"></div>
+<p id="live" class="sr" aria-live="polite"></p>
+<script src="app.js"></script>
+</body>
+</html>
