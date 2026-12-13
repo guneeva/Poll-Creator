@@ -1,6 +1,6 @@
 "use strict";
 /* =====================================================================
-   TIEBREAK — JavaScript (addım-addım izah üçün 9 hissəyə bölünüb)
+   TIEBREAK — JavaScript (9 hissəyə bölünüb)
    1. Məlumat və yaddaş   2. Köməkçi funksiyalar   3. Nəticələrin hesablanması
    4. Səhifələr (HTML qaytaran funksiyalar)   5. Router   6. Hadisələr
    7. Səsvermə axını   8. Moderasiya və idarəetmə   9. Başlanğıc
