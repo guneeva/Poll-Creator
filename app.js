@@ -48,7 +48,7 @@ function sample() {
 function load() { data = JSON.parse(localStorage.getItem(KEY) || "null") || sample(); settleDue(); }
 function save() { localStorage.setItem(KEY, JSON.stringify(data)); }
 
-// Dövlət maşını: vaxtı bitən açıq sorğu avtomatik "settled" olur (oxuyanda yoxlanılır)
+// Vəziyyət maşını: vaxtı bitən açıq sorğu avtomatik "settled" olur (oxuyanda yoxlanılır)
 function settleDue() {
   let changed = false;
   data.polls.forEach(p => {
